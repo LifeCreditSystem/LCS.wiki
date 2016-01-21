@@ -10,13 +10,14 @@ Gamification is the application of gaming principles and methods in a traditiona
 
 ## Links to relevant information
 
-* (link to spreadsheet example)
+* [App template](https://drive.google.com/folderview?id=0B6uhbkeV6iwQMmRjaE9oY1pBN0U&usp=sharing)
 * [MIT IAP project page](http://law.mit.edu/napkinstolaunch)
-* [project wiki](https://github.com/ClarenceDowSpielman/project-prep/wiki)
-* other stuff
+* [LCS wiki](https://github.com/LifeCreditSystem/LCS/wiki)
+* [Method and corresponding app function](https://github.com/LifeCreditSystem/LCS/wiki/Method-and-Corresponding-App-Function)
 
 ## For more information and to get involved:
 
-[Life Credit System blog](http://lifecreditsystem.blogspot.com/)
+* [Life Credit System blog](http://lifecreditsystem.blogspot.com/)
+* [Join our Beta-testers Google Group](https://groups.google.com/forum/#!forum/lifecreditsystem)
 
 [link to sign up on email list/google group]
