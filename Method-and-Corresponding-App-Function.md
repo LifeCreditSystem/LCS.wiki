@@ -27,6 +27,7 @@
  |  | b.)  Example: (Therapist): I just ate my lunch too fast and I have a stomach ache.  I'm at a 5 right now.  Where are you?  (Client): I'm feeling good, I'm at an 8.
  |  | c.)  Client receives bonus LC's for meeting a daily, weekly and monthly goal for total instances of self-reporting
  | 3.)  Phase 2 - performed by client on specific targeted behavior (ex. ritualistic finger picking) or skill (ex. change of plans)
+ | 4.)  Phase 3 - client creates 'To-do' list with Reminders app in session with therapist and checks off as completed.  Generalizes use of tool in other domains (home, personal life, etc.)
 7.)  Self-reviewing | 1.)  Daily | a.)  At random times comment, "I noticed that you just earned __LC's in category __" to prompt self-review and self-awareness
  |  |  b.)  Use visualizations to prompt self-review.  Example: (Therapist): I wonder how many levels you've earned so far? *show levels visualization*
  |  |  c.)  If client is non-compliant, casually remark, "Well, it is up to you if you want to earn LC's."  Refer back to client's goals if non-compliance persists.
@@ -44,6 +45,12 @@
  | 3.)  'Mining for LC's' | i.)  In session therapist may prompt, "How was your weekend/day?  Is there anything you'd like to mine for LC's?
  |  | ii.)  If client says, "Yes", go through event and break it down across the LCS categories of that client's program
  |  | iii.)  Ex.  "My mom put Net Nanny on my computer on Saturday.  Later I got really mad at my dad and swore at him, but I didn't throw my computer.  Then on Sunday I suggested that we go golfing." | Client experienced denial and had to self-regulate, but then vented anger towards his dad.  He did show self-control in not throwing his computer, which has been a past behavior.  For this he earns LC's for Denial and Self-regulation.  Then on Sunday he did relationship maintenance with his dad, and earns significant LC's for Relationships.
+8.)  Self-management | Use of Trello to create and track goals, milestones, and the evolution of programs
+ | Google Calendars to classify events (for fun, with family, school, etc.), create appointments and upkeep schedule
+ | Reminder's App to make in-session 'To-Do' lists
+ | Self management routine | 1.)  Start every session by checking Trello and Google Calendar.  Preview entire week.  Create regular and expected opportunities for client to give feedback about program, schedule, and step into 'CEO' role for program
+ |  | 2.)  Preview day.  Make 'To-Do' list on Reminder App
+ |  | 3.)  Check off 'To-Do's as done.  Bonus LC awarded for completion of all To-Do's.  Bonus LC awarded for independent self-reporting.
 9.)  Use of LCS outside of session | Other stakeholders may collaborate and apply LCS in various contexts: | 1.)  In community with therapist
  |  | 2.)  In academic session with special educators
  |  | 3.)  In home with parents while working on specific skills such as chores
@@ -57,4 +64,10 @@
  |  | 5.)  Self-review | Verbally processing or commenting on past or current behavior/situations
  |  | 6.)  Self-reporting | Remarking upon or physically documenting instances of behaviors or internal states
 9.)  Intrinsic motivation | In contrast to 'Reward and Consequence' behavioral techniques, which are dependent upon outside actors and interventions, intrinsic motivation comes from within.  LCS recognizes that each client is different and will require a unique blend.  The focus, however, is on eliciting intrinsic motivation. | 
-10.)  Gamification | In LCS v0.1: Gamification is present in 
+10.)  Gamification | Gamification is the application of gaming principles and methods in a traditionally non-game arena. | In LCS v0.1: | 1.)  Gamified reward system used in LCS grants experience points, or 'Life Credits'
+ |  |  | 2.)  Gamified language of [performance](https://github.com/LifeCreditSystem/LCS/wiki/LCS-Example-Attack-Table), 'Debriefing', 'Mining for LC'
+ |  | In future versions | 1.)  Enhanced LC game mechanics (bonus LC awarded for multiple skills/meta-skills used during a single event)
+ |  |  | 2.)  Client LCS avatar that responds to and reflects earned levels/LC
+ |  |  | 3.)  Social network of LCS avatar's (LCS client profile and all associated medical information NOT shared with social network)
+ |  |  | 3.)  [Game](http://lifehacker.com/fitrpg-turns-your-fitbit-into-a-game-you-play-with-frie-1602140820) in social network through which LC's may be used to play with LCS avatar
+
