@@ -69,5 +69,5 @@
  |  | In future versions | 1.)  Enhanced LC game mechanics (bonus LC awarded for multiple skills/meta-skills used during a single event)
  |  |  | 2.)  Client LCS avatar that responds to and reflects earned levels/LC
  |  |  | 3.)  Social network of LCS avatar's (LCS client profile and all associated medical information NOT shared with social network)
- |  |  | 3.)  [Game](http://lifehacker.com/fitrpg-turns-your-fitbit-into-a-game-you-play-with-frie-1602140820) in social network through which LC's may be used to play with LCS avatar
+ |  |  | 4.)  [Game](http://lifehacker.com/fitrpg-turns-your-fitbit-into-a-game-you-play-with-frie-1602140820) in social network through which LC's may be used to play with LCS avatar
 
